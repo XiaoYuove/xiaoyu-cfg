@@ -5,8 +5,8 @@
   "showOnce": false,
   "minIntervalSeconds": 0,
   "delaySeconds": 0.6,
-  "autoDismissSeconds": 0,
-  "dismissOnTapOutside": true,
+  "autoDismissSeconds": 5,
+  "dismissOnTapOutside": false,
   "buttons": [
     {
       "title": "好的大王"
