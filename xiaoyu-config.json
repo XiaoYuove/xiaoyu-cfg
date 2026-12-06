@@ -5,7 +5,7 @@
   "showOnce": false,
   "minIntervalSeconds": 0,
   "delaySeconds": 0.6,
-  "autoDismissSeconds": 5,
+  "autoDismissSeconds": 0,
   "dismissOnTapOutside": false,
   "buttons": [
     {
