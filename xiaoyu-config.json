@@ -1,0 +1,40 @@
+{
+  "title": "🐟 小鱼弹窗（云端版）",
+  "message": "你好！这是云端配置的文本 ✨\n改这里，所有设备都会更新。",
+  "showEveryLaunch": true,
+  "minIntervalSeconds": 0,
+  "delaySeconds": 0.6,
+  "autoDismissSeconds": 0,
+  "dismissOnTapOutside": true,
+  "buttons": [
+    {
+      "title": "知道了"
+    },
+    {
+      "title": "🐟 打开主页",
+      "url": "https://github.com"
+    }
+  ],
+  "glass": {
+    "blurStyle": 16,
+    "width": 320,
+    "cornerRadius": 32,
+    "borderWidth": 1.2,
+    "borderAlpha": 0.5,
+    "highlightAlpha": 0.35,
+    "tintColor": "#FFFFFF",
+    "tintAlpha": 0.12,
+    "shadowAlpha": 0.25,
+    "buttonCornerRadius": 20
+  },
+  "text": {
+    "titleColor": "#FFFFFFFF",
+    "messageColor": "#FFFFFFB8",
+    "buttonTitleColor": "#FFFFFFFF",
+    "fontScale": 1
+  },
+  "animation": {
+    "duration": 0.55,
+    "springDamping": 0.72
+  }
+}
