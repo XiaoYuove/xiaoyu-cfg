@@ -14,6 +14,10 @@
     {
       "title": "点击进群",
       "url": "https://qm.qq.com/q/5XFSCxSjfy"
+    },
+    {
+      "title": "不再提示",
+      "noMore": true
     }
   ],
   "glass": {
