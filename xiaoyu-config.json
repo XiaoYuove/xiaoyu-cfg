@@ -41,5 +41,6 @@
   "animation": {
     "duration": 0.55,
     "springDamping": 0.72
-  }
+  },
+  "waitSeconds": 5
 }
